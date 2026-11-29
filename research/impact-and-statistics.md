@@ -1,21 +1,21 @@
 # Our Wave Community — Impact & Statistics
 
-**Last Updated:** 2026-11-22<br>
+**Last Updated:** 2026-11-29<br>
 **Source:** [community.ourwave.org](https://community.ourwave.org)
 
 ## Platform Reach
 
 | Metric | Count |
 |--------|-------|
-| Community Users | 543,864+ |
-| Survivor Stories | 2,037+ |
-| Messages of Hope | 1,902+ |
-| Expert Answers | 860+ |
-| Resource Referrals | 61,758+ |
-| Countries Reached | 195+ |
+| Community Users | 546,840+ |
+| Survivor Stories | 2,046+ |
+| Messages of Hope | 1,915+ |
+| Expert Answers | 867+ |
+| Resource Referrals | 62,439+ |
+| Countries Reached | 199+ |
 | Countries Survivors Have Shared From | 93+ |
 | U.S. States / Territories Reached | 51+ |
-| Content Views | 1,032,031+ |
+| Content Views | 1,038,181+ |
 
 ## About the Data
 

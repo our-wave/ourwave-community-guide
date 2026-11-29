@@ -1,6 +1,6 @@
 # Our Wave — LLM-Friendly Endpoints
 
-**Last Updated:** 2026-11-22
+**Last Updated:** 2026-11-29
 
 ## Overview
 

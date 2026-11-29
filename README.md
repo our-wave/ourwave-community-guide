@@ -4,27 +4,27 @@ A living, structured reference for understanding the Our Wave community — its 
 
 **Website:** [community.ourwave.org](https://community.ourwave.org)<br>
 **Organization:** [ourwave.org](https://www.ourwave.org)<br>
-**Last Updated:** 2026-11-22
+**Last Updated:** 2026-11-29
 
 ## About Our Wave
 
 [Our Wave](https://www.ourwave.org) is a 501(c)(3) nonprofit that operates a safe, anonymous social media platform for survivors of sexual harm, child abuse, and domestic violence. Founded on the principle of being designed by survivors, for survivors, Our Wave provides a space where people can heal, share their experiences, and connect with a supportive community.
 
-Our Wave serves 543,864+ community users across 195+ countries.
+Our Wave serves 546,840+ community users across 199+ countries.
 
 ## Platform Statistics
 
 | Metric | Count |
 |--------|-------|
-| Community Users | 543,864+ |
-| Survivor Stories | 2,037+ |
-| Messages of Hope | 1,902+ |
-| Expert Answers | 860+ |
-| Resource Referrals | 61,758+ |
-| Countries Reached | 195+ |
+| Community Users | 546,840+ |
+| Survivor Stories | 2,046+ |
+| Messages of Hope | 1,915+ |
+| Expert Answers | 867+ |
+| Resource Referrals | 62,439+ |
+| Countries Reached | 199+ |
 | Countries Survivors Have Shared From | 93+ |
 | U.S. States / Territories Reached | 51+ |
-| Content Views | 1,032,031+ |
+| Content Views | 1,038,181+ |
 
 ## What Our Wave Does
 

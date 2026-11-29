@@ -1,7 +1,7 @@
 # Our Wave Community — Platform Overview
 
 **Website:** [community.ourwave.org](https://community.ourwave.org)<br>
-**Last Updated:** 2026-11-22
+**Last Updated:** 2026-11-29
 
 ## Name
 
@@ -26,10 +26,10 @@ To create a compassionate, interactive community and digital space where survivo
 
 ## Highlights
 
-- 543,864+ community users; 2,037+ stories; 1,902+ messages of hope; 860+ expert answers; 61,758+ resource referrals
-- Community users across 51 U.S. states and 195 countries
+- 546,840+ community users; 2,046+ stories; 1,915+ messages of hope; 867+ expert answers; 62,439+ resource referrals
+- Community users across 51 U.S. states and 199 countries
 - Survivors have shared stories, questions, and messages from 93 countries
-- More than 1,032,031 content views
+- More than 1,038,181 content views
 - Story submissions undergo sensitive review for anonymity, redaction, and trigger-warning application
 - Platform guided by core values of being survivor-centered, protecting privacy and anonymity, and following trauma-informed principles
 - Ensures anonymity, secure moderation, and trauma-informed design

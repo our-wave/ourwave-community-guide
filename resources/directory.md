@@ -1,8 +1,8 @@
 # Our Wave — Resources for Survivors
 
-**Last Updated:** 2026-11-22<br>
+**Last Updated:** 2026-11-29<br>
 **Full Directory:** [community.ourwave.org/resources](https://community.ourwave.org/resources)<br>
-**Total Resources:** 104
+**Total Resources:** 112
 
 ## About These Resources
 
@@ -309,10 +309,10 @@ These resources have been curated by Our Wave for survivors of sexual harm, chil
 
 ---
 
-### Line 114 Honduras
+### Línea 114 Mujer "Vivir sin Miedo"
 
 **Link:** [View on Our Wave](https://community.ourwave.org/resource/line-114-honduras)<br>
-**Description:** The 114 hotline in Honduras provides 24/7 emergency support for victims of gender-based violence, offering immediate assistance, protection, and referrals for psychological, legal, and social services.<br>
+**Description:** Línea 114 is run by Honduras's National Police. Calling it means talking to the police, and the call can be treated as filing a report. It is free and open 24 hours.<br>
 **Virtual Services:** Yes<br>
 **Countries Served:** Honduras<br>
 **Phone:** 114<br>
@@ -946,11 +946,51 @@ These resources have been curated by Our Wave for survivors of sexual harm, chil
 
 ---
 
+### Line 182 Panama
+
+**Link:** [View on Our Wave](https://community.ourwave.org/resource/line-182-panama)<br>
+**Description:** Panama's national line for women facing gender-based violence, from the Ministerio de la Mujer. Call 182 for free guidance and support, 24 hours a day.<br>
+**Virtual Services:** Yes<br>
+**Countries Served:** Panama<br>
+**Phone:** 182<br>
+
+---
+
+### Line 171 Ecuador (Ministry of Health)
+
+**Link:** [View on Our Wave](https://community.ourwave.org/resource/line-171-ecuador-ministry-of-health)<br>
+**Description:** A free national line from Ecuador's Ministry of Public Health, answered by health staff. Call 171 and choose option 2 for advice on gender-based violence, including sexual violence, or option 6 for crisis support. Open every day; the ministry lists 7:00 to 20:00.<br>
+**Virtual Services:** Yes<br>
+**Countries Served:** Ecuador<br>
+**Phone:** 171 (Option 2: gender-based violence advice. Option 6: crisis support)<br>
+
+---
+
+### Line 133 Nicaragua
+
+**Link:** [View on Our Wave](https://community.ourwave.org/resource/line-133-nicaragua)<br>
+**Description:** A free helpline from Nicaragua's Ministry of the Family, Adolescence and Childhood. It is focused on children, adolescents and families, including child sexual abuse.<br>
+**Virtual Services:** Yes<br>
+**Countries Served:** Nicaragua<br>
+**Phone:** 133<br>
+
+---
+
 ### Aimee Says
 
 **Link:** [View on Our Wave](https://community.ourwave.org/resource/aimee-says)<br>
 **Description:** Aimee Says is an AI-powered support assistant designed for survivors of domestic, post-separation, narcissistic, and emotional abuse, offering confidential chat, evidence documentation, and legal-prep tools. It helps users recognize abuse patterns, document incidents, create safety plans, and prepare for legal proceedings—available 24/7 with no registration required.<br>
 **Virtual Services:** Yes<br>
+
+---
+
+### Línea 155 Colombia (National Police)
+
+**Link:** [View on Our Wave](https://community.ourwave.org/resource/national-violence-against-women-helpline)<br>
+**Description:** Línea 155 is run and answered by Colombia's National Police. Talking to it means talking to the police. It gives women facing violence free guidance, 24 hours a day, including how to make a report.<br>
+**Virtual Services:** Yes<br>
+**Countries Served:** Colombia<br>
+**Phone:** 155<br>
 
 ---
 
@@ -971,12 +1011,51 @@ These resources have been curated by Our Wave for survivors of sexual harm, chil
 
 ---
 
+### Get Help Now: Crisis Lines Canada
+
+**Link:** [View on Our Wave](https://community.ourwave.org/resource/get-help-now-crisis-lines-canada)<br>
+**Description:** The Government of Canada's list of crisis lines for anyone affected by gender-based violence. It gives the sexual violence and family violence lines for each province and territory, and national lines such as Hope for Wellness, Kids Help Phone and 988.<br>
+**Virtual Services:** Yes<br>
+**Countries Served:** Canada<br>
+
+---
+
+### Women's Line 079 Mexico
+
+**Link:** [View on Our Wave](https://community.ourwave.org/resource/womens-line-079-mexico)<br>
+**Description:** Mexico's national line for women facing violence, from the federal Secretaría de las Mujeres. Call 079 and choose option 1 for guidance and support, 24 hours a day, every day.<br>
+**Virtual Services:** Yes<br>
+**Countries Served:** Mexico<br>
+**Phone:** 079 (Choose option 1)<br>
+
+---
+
+### 911 Costa Rica (emergency line, police may be sent)
+
+**Link:** [View on Our Wave](https://community.ourwave.org/resource/911-costa-rica-emergency-line-police-may-be-sent)<br>
+**Description:** Costa Rica's national emergency number. Calls about violence are passed to staff from INAMU, the national women's institute, but the police are told during the call and may be sent. Free, 24 hours a day.<br>
+**Virtual Services:** Yes<br>
+**Countries Served:** Costa Rica<br>
+**Phone:** 911<br>
+
+---
+
 ### 5WAVES
 
 **Link:** [View on Our Wave](https://community.ourwave.org/resource/5waves)<br>
 **Description:** 5WAVES.org is a lived-experience-led nonprofit, providing Worldwide Awareness, Voice, Education, and Support (WAVES) around sibling sexual trauma and abuse. Our site includes links to online peer support opportunities, a blog featuring voices of lived experience, links to reliable information about SSTA, current opportunities to participate in research, and more.<br>
 **Virtual Services:** Yes<br>
 **Countries Served:** United States<br>
+
+---
+
+### National Police Equatorial Guinea
+
+**Link:** [View on Our Wave](https://community.ourwave.org/resource/national-police-equatorial-guinea)<br>
+**Description:** This is the National Police, not a support line. There is no confidential helpline for sexual or domestic violence in Equatorial Guinea. If this number doesn't connect, try +240 666 404 040.<br>
+**Virtual Services:** Yes<br>
+**Countries Served:** Equatorial Guinea<br>
+**Phone:** +240666303030<br>
 
 ---
 
