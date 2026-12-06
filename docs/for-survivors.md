@@ -1,7 +1,7 @@
 # Our Wave — For Survivors
 
 **Website:** [community.ourwave.org](https://community.ourwave.org)<br>
-**Last Updated:** 2026-11-29
+**Last Updated:** 2026-12-06
 
 ## You Are Not Alone
 
